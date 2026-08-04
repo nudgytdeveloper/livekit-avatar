@@ -1,0 +1,1 @@
+livekit-agents[anam,tavus]~=1.5
