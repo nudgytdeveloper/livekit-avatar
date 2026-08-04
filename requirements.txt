@@ -1,1 +1,6 @@
-livekit-agents[anam,tavus]~=1.5
+# Source of truth is pyproject.toml (uv). Kept in sync for tooling that
+# expects a requirements file.
+#
+# Pinned exactly, never floated (NFR-6). `~=1.5` is a floor, not a 1.5 pin --
+# it resolves to 1.6.8 as of 2026-08-04.
+livekit-agents[anam,tavus]==1.6.8
